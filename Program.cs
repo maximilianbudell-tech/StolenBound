@@ -1,4 +1,4 @@
-﻿// Spelet kommer heta ChronoBound och vara inspirerat av Stolen Realm 1 och 2.
+﻿// Spelet kommer heta StolenBound och vara inspirerat av Stolen Realm 1 och 2.
 
 // Spelet kommer vara ett turn based RPG där man kan ha upp till 6 karaktärer.
 // Kommer vara en campaign där man utvecklar sina karaktärer, får bättre equipment och låser upp nya världar.
@@ -91,4 +91,57 @@
 // Kommer kanske försöka göra fullscreen och menyer som man navigerar med piltangenter.
 
 
+
+using System.Runtime.CompilerServices;
+
+bool GameIsRunning = true;
+
+
+
+
+while (GameIsRunning)
+{
+    Console.WriteLine("StolenBound");
+
+
+
+    Console.WriteLine ("[1] Start");
+
+    Console.WriteLine("[2] Exit");
+
+    Console.WriteLine("Tryck på 1 eller 2");
+
+    ConsoleKeyInfo keyInfo = Console.ReadKey(intercept: true);
+
+    if (keyInfo.KeyChar == '1')
+    {
+        Console.WriteLine("Start");
+        
+    }
+    else if (keyInfo.KeyChar == '2')
+    {
+        Console.Clear();
+        Console.WriteLine("Avslutar...");
+        Thread.Sleep(1000);
+        Console.Clear();
+        Console.WriteLine("3");
+        Thread.Sleep(1000);
+        Console.Clear();
+        Console.WriteLine("2");
+        Thread.Sleep(1000);
+        Console.Clear();
+        Console.WriteLine("1");
+        Thread.Sleep(1000);
+        Console.Clear();
+        Console.WriteLine("Hejdå!");
+        Thread.Sleep(1000);
+        Environment.Exit(0);
+    }
+    else
+    {
+        Console.Clear();
+        Console.WriteLine("Du tröck på fel key");
+        Console.Clear();
+    }
+}
 
